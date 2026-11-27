@@ -1,0 +1,12 @@
+{
+  "grid_cell_index": {
+    "prefix": "grid_cell_index",
+    "body": "grid_cell_index(${1:x}, ${2:y}, ${3:width}, ${4:height})",
+    "description": "Grid Cell Index \u00b7 Map an in-bounds integer cell into a zero-based row-major array with explicit dimension checks."
+  },
+  "Import grid_cell_index": {
+    "prefix": "use_grid_cell_index",
+    "body": "use vendor::grid_cell_index::grid_cell_index;",
+    "description": "Import the installed Grid Cell Index module"
+  }
+}
