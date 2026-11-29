@@ -6,6 +6,9 @@ Map an in-bounds integer cell into a zero-based row-major array with explicit di
 
 Geometry, maps and layout · library · 0.1.1
 
+<!-- blyx-repository-traffic -->
+[![GitHub views, clones, stars and forks for blyx-grid-cell-index](https://raw.githubusercontent.com/Rahulchaube1/blyxxxx/refs/heads/codex/github-traffic/cards/blyx-grid-cell-index.svg)](https://github.com/Rahulchaube1/blyxxxx/blob/codex/github-traffic/README.md#blyx-grid-cell-index)
+
 ## Function
 
 ```blyx
